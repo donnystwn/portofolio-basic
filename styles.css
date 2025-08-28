@@ -1,0 +1,73 @@
+/* Reset dasar agar konsisten di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Lebih mudah mengatur ukuran elemen */
+}
+
+body {
+    background-color: black; /* Warna latar belakang halaman */
+    color: white; /* Warna teks default */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+   padding: 20px; /* Spasi dalam navbar */
+   text-align: center; /* Link di tengah */
+}
+
+.navbar a {
+    display: inline-flex; /* Biar teks + icon sejajar */
+    align-items: center; /* Posisikan icon & teks sejajar vertikal */
+    gap: 5px; /* Jarak antara icon dan teks */
+    color: white; /* Warna teks link */
+    text-decoration: none; /* Hilangkan garis bawah link */
+    padding: 0 10px; /* Spasi kanan & kiri tiap link */
+}
+
+.navbar a:hover {
+    color: lightskyblue; /* Warna teks saat hover */
+    transition: 0.5s; /* Efek transisi halus */
+}
+
+.fa-brands {
+   color: white; /* Warna default icon font awesome */
+}
+
+/* ===== CONTAINER (isi utama) ===== */
+.container {
+  display: flex; /* Susun konten secara horizontal (teks & foto) */
+  justify-content: center; /* Konten rata tengah horizontal */
+  align-items: center; /* Konten rata tengah vertikal */
+  gap: 40px; /* Jarak antara teks & foto */
+  min-height: 100vh; /* Tinggi minimal: penuh 1 layar */
+  color: white; /* Warna teks default dalam container */
+}
+
+/* ===== TEKS ===== */
+.pertama {
+  font-size: 1rem; /* Ukuran teks kecil (sekitar 16px) */
+  color: white; /* Pastikan warna putih */
+}
+
+h1 {
+  font-size: 2.5rem; /* Judul besar (sekitar 40px) */
+  font-weight: bold; /* Teks tebal */
+  margin: 10px 0; /* Jarak atas & bawah */
+}
+
+.content p {
+  font-size: 1rem; /* Ukuran teks standar */
+  line-height: 0.5; /* Tinggi baris, terlalu kecil, bisa bikin teks susah dibaca */
+}
+
+/* ===== FOTO PROFIL ===== */
+.profile img {
+    width: 100%; /* Biar fleksibel di container */
+    max-width: 200px; /* Tapi jangan lebih dari 200px */
+    height: auto; /* Tinggi menyesuaikan proporsi gambar */
+    border-radius: 50%; /* Biar jadi lingkaran */
+    border: 5px solid red; /* Bingkai merah */
+    box-shadow: 0 0 20px red; /* Efek glow merah */
+    object-fit: cover; /* Potong gambar biar tetap rapi */
+}
